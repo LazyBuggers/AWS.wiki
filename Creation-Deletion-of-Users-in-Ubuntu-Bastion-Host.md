@@ -1,5 +1,5 @@
 
-# Creation/Deletion of Users in Ubuntu Bastion Host 
+## Creation/Deletion of Users in Ubuntu Bastion Host 
 1. Logon to Bastion Host – XX.XX.XX.XX with Ubuntu account using Putty
 
 2. Create new user using below command 
